@@ -1,0 +1,51 @@
+name: mybot
+description: Mybot - A Personal AI Assistant
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  flutter_markdown: ^0.7.7
+  url_launcher: ^6.3.1
+  pdf: ^3.11.1
+  printing: ^5.14.2
+  uuid: ^4.5.1
+  speech_to_text: ^7.3.0
+  flutter_tts: ^4.2.3
+  path_provider: ^2.1.5
+  share_plus: ^11.1.0
+  permission_handler: ^12.0.1
+  provider: ^6.1.5
+  intl: ^0.20.2
+  image_picker: ^1.1.2
+  flutter_contacts: ^2.6.0
+  archive: ^4.5.2
+  flutter_highlighter: ^0.1.1
+  markdown: ^7.3.1
+  mailer: ^7.2.0
+  workmanager: ^0.10.10
+  flutter_local_notifications: ^22.3.2
+  connectivity_plus: ^7.3.1
+  torch_light: ^2.0.0
+  device_info_plus: ^12.4.0
+  battery_plus: ^7.1.2
+  webview_flutter: ^4.14.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mockito: ^5.4.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
